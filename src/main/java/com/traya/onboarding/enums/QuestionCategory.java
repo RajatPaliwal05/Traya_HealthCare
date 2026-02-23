@@ -1,0 +1,15 @@
+package com.traya.onboarding.enums;
+
+public enum QuestionCategory {
+    HAIR_LOSS,
+    SCALP_HEALTH,
+    LIFESTYLE,
+    FAMILY_HISTORY,
+    MEDICAL_HISTORY,
+    HAIR_CARE_ROUTINE,
+    DIETARY_HABITS,
+    STRESS_LEVEL,
+    SLEEP_PATTERNS,
+    PHYSICAL_ACTIVITY,
+    ENVIRONMENTAL_FACTORS
+}

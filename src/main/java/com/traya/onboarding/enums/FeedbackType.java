@@ -1,0 +1,16 @@
+package com.traya.onboarding.enums;
+
+public enum FeedbackType {
+    PRODUCT_REVIEW,
+    SERVICE_REVIEW,
+    DOCTOR_REVIEW,
+    APPOINTMENT_FEEDBACK,
+    TREATMENT_FEEDBACK,
+    DIET_PLAN_FEEDBACK,
+    EXERCISE_PLAN_FEEDBACK,
+    APP_FEEDBACK,
+    GENERAL_FEEDBACK,
+    COMPLAINT,
+    SUGGESTION,
+    BUG_REPORT
+}
